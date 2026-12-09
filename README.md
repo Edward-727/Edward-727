@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://edward-727.github.io/">
-    <img src="https://edward-727.github.io/profile-banner.gif" width="100%" alt="Animated Sticker Flood banner — stickers flowing across a lavender canvas." />
+    <img src="https://edward-727.github.io/profile-banner.webp" width="100%" alt="High-resolution animated Sticker Flood banner — colorful stickers flowing across a lavender canvas." />
   </a>
   <h1>Hi, I'm Edward 👋</h1>
   <p><strong>I build playful, interactive web experiences.</strong></p>
@@ -35,3 +35,4 @@ I use these tools to build responsive interfaces and playful browser interaction
   <br />
   <strong>Welcome! Explore the demo, browse my projects, and follow along as I build what’s next.</strong>
 </div>
+
