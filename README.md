@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://edward-727.github.io/">
-    <img src="https://edward-727.github.io/profile-banner-1280.gif" width="100%" alt="High-resolution animated Sticker Flood banner — colorful stickers flowing across a lavender canvas." />
+    <img src="https://edward-727.github.io/profile-banner-hd-v2.webp?20261209" alt="High-resolution animated Sticker Flood banner — colorful stickers flowing across a lavender canvas." />
   </a>
   <h1>Hi, I'm Edward 👋</h1>
   <p><strong>I build playful, interactive web experiences.</strong></p>
